@@ -1,4 +1,24 @@
-# TMDb-Movies-Data-Analysis
-TMDb-Movies-Analysis is an report for analyzing the TMDB movie data containing information about movies from The Movie Database (TMDB). Firstly, the report raises some questions based on the dataset needed to be researched. Secondly, the dataset is cleaned and Exploratory Data Analysis (EDA) is implemented to find the insight according to the research questions. Finally, the conclusion is drawn to illustrate these insights.
+# TMDb Movies Data Analysis
 
-The tools used in this report are Python libraries - numpy, pandas, and matplotlib. The Jupyter notebook is used to illustrate the interactive analysis
+An exploratory analysis of a movie dataset associated with The Movie Database (TMDb). The notebook frames questions about the data, cleans the dataset, performs exploratory analysis, and presents findings in a rendered report.
+
+## Contents
+
+- `TMDb Movies Analysis.ipynb` — interactive analysis
+- `TMDb Movies Analysis.html` — rendered notebook report
+- `tmdb-movies.csv` — dataset used by the analysis
+
+The analysis uses Python with pandas, NumPy, and Matplotlib.
+
+## Run the notebook
+
+1. Install Python and Jupyter Notebook or JupyterLab.
+2. Install the required libraries:
+
+   ```bash
+   python -m pip install pandas numpy matplotlib jupyter
+   ```
+
+3. Open the notebook from the repository root and run the cells in order.
+
+The dataset is included, so no external data download is required. Review the notebook's research questions and cleaning choices when interpreting its conclusions.
